@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+*.db
+backend/artifacts/*
+!backend/artifacts/.gitkeep
+# Projet Flutter généré (cf. README §3) : `flutter create` + copie de frontend/
+sentiment_fr/
